@@ -4,7 +4,7 @@ The Cerebral project is 3 years old and the community, and me personally, has le
 
 This project is going to be implemented by specification and it will follow some core values:
 
-1. The new project should be true to the current API of Cerebral. That means there should be minimal change in concepts, allowing for ease of transition
+1. The new project will be true to the current API of Cerebral. That means there should be minimal change in concepts, allowing for ease of transition
 
 2. The new project should encourage contributions from the start
 
